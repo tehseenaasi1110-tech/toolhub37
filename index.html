@@ -1,0 +1,1321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToolHub - 100+ Free Online Tools for Image, SEO, Text & More</title>
+  <meta name="description" content="ToolHub is your ultimate resource for 100+ free online tools. Convert images, optimize SEO, count words, calculate finances, and more – all in one place.">
+  <meta name="keywords" content="free online tools, image converter, seo tools, text utilities, financial calculators, math tools, web utilities">
+  <link rel="canonical" href="https://toolhub.com/index.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://toolhub.com/index.html">
+  <meta property="og:title" content="ToolHub - 100+ Free Online Tools">
+  <meta property="og:description" content="Access 100+ free, fast, and reliable digital tools for SEO, images, text, and more.">
+  <meta property="og:image" content="https://toolhub.com/assets/og-image.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://toolhub.com/index.html">
+  <meta property="twitter:title" content="ToolHub - 100+ Free Online Tools">
+  <meta property="twitter:description" content="Access 100+ free, fast, and reliable digital tools for SEO, images, text, and more.">
+  <meta property="twitter:image" content="https://toolhub.com/assets/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <!-- JSON-LD Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ToolHub",
+    "url": "https://toolhub.com/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://toolhub.com/index.html?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  >
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  >
+
+  <style>
+    :root {
+      --page-bg: #f4f6ff;
+      --brand: #2563eb;
+      --text-main: #1f2937;
+      --text-muted: #6b7280;
+      --card-border: #e5e7eb;
+      --card-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --blue-purple-gradient: linear-gradient(135deg, #3b82f6 0%, #6366f1 55%, #8b5cf6 100%);
+    }
+
+    body {
+      background: linear-gradient(180deg, #eff3ff 0%, #f7f4ff 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+    }
+
+    .navbar {
+      background: var(--blue-purple-gradient) !important;
+    }
+
+    .navbar .nav-link,
+    .navbar .navbar-brand {
+      color: #ffffff !important;
+    }
+
+    .navbar-toggler {
+      border: none;
+      box-shadow: none !important;
+      padding-right: 0;
+    }
+
+    .navbar-toggler:focus {
+      box-shadow: none;
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    .navbar .nav-link:hover {
+      opacity: 0.88;
+    }
+
+    .category-dropdown-menu {
+      max-height: 70vh;
+      overflow-y: auto;
+      min-width: 260px;
+    }
+
+    .navbar-brand .logo-dot {
+      color: #dbeafe;
+      font-weight: 700;
+    }
+
+    .section-title {
+      scroll-margin-top: 95px;
+    }
+
+    @media (min-width: 992px) {
+      .navbar .dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+      }
+    }
+
+    @media (max-width: 991.98px) {
+      .navbar-collapse {
+        text-align: right;
+      }
+
+      .navbar-nav {
+        align-items: flex-end;
+      }
+
+      .navbar .dropdown-menu {
+        right: 0;
+        left: auto;
+      }
+    }
+
+    .hero-section {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.12) 0%, rgba(139, 92, 246, 0.12) 100%);
+      border-bottom: 1px solid #e8edf5;
+    }
+
+    .hero-title {
+      font-size: clamp(1.8rem, 2.5vw, 2.8rem);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .hero-subtitle {
+      color: var(--text-muted);
+      max-width: 680px;
+    }
+
+    .search-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .search-input {
+      border-radius: 999px;
+      border: 1px solid #dbe3ef;
+      padding: 0.9rem 1.2rem;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    .search-input:focus {
+      border-color: #9dc0ff;
+      box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+    }
+
+    .tool-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: #ffffff;
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 1rem;
+      height: 100%;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      box-shadow: 0 2px 8px rgba(2, 6, 23, 0.04);
+    }
+
+    .tool-card:hover,
+    .tool-card:focus-visible {
+      transform: translateY(-4px) scale(1.01);
+      box-shadow: var(--card-shadow);
+      border-color: #cdd9ee;
+      color: inherit;
+    }
+
+    .tool-card-title {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .tool-card-text {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .section-title {
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .no-results {
+      display: none;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 1.25rem;
+    }
+
+    footer {
+      color: #ffffff;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      background: var(--blue-purple-gradient);
+    }
+
+    .footer-logo {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .footer-text {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 420px;
+    }
+
+    .footer-nav-title {
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+
+    .footer-nav {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 0.75rem 1.2rem;
+    }
+
+    .footer-link {
+      color: #ffffff;
+      text-decoration: none;
+      opacity: 0.95;
+    }
+
+    .footer-link:hover {
+      color: #ffffff;
+      opacity: 0.8;
+    }
+
+    .footer-copy {
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      margin-top: 1rem;
+      padding-top: 0.8rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    @media (max-width: 991.98px) {
+      .footer-nav {
+        justify-content: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg border-bottom">
+      <div class="container py-1">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <i class="bi bi-tools me-1" aria-hidden="true"></i>
+          <span class="logo-dot">Tool</span>Hub
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="categoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Categories
+              </a>
+              <ul class="dropdown-menu category-dropdown-menu" aria-labelledby="categoriesDropdown">
+                <li><a class="dropdown-item" href="#image-tools">Image Tools</a></li>
+                <li><a class="dropdown-item" href="#seo-tools">SEO Tools</a></li>
+                <li><a class="dropdown-item" href="#text-tools">Text Tools</a></li>
+                <li><a class="dropdown-item" href="#developer-tools">Developer Tools</a></li>
+                <li><a class="dropdown-item" href="#math-and-calculators">Math &amp; Calculators</a></li>
+                <li><a class="dropdown-item" href="#unit-converters">Unit Converters</a></li>
+                <li><a class="dropdown-item" href="#security-and-encryption-tools">Security &amp; Encryption Tools</a></li>
+                <li><a class="dropdown-item" href="#social-media-tools">Social Media Tools</a></li>
+                <li><a class="dropdown-item" href="#miscellaneous-tools">Miscellaneous Tools</a></li>
+                <li><a class="dropdown-item" href="#color-tools">Color Tools</a></li>
+                <li><a class="dropdown-item" href="#financial-calculators">Financial Calculators</a></li>
+                <li><a class="dropdown-item" href="#fitness-and-health-calculators">Fitness &amp; Health Calculators</a></li>
+                <li><a class="dropdown-item" href="#math-calculators">Math Calculators</a></li>
+                <li><a class="dropdown-item" href="#other-calculators">Other Calculators</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="popular-tools.html">Popular</a></li>
+            <li class="nav-item"><a class="nav-link" href="about-us.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section py-5">
+      <div class="container text-center">
+        <h1 class="hero-title mb-3">Find the Right Tool in Seconds</h1>
+        <p class="hero-subtitle mx-auto mb-4">
+          Browse your complete library of tools. Start typing in the search bar to instantly filter cards by title.
+        </p>
+        <div class="search-wrap">
+          <label for="toolSearch" class="visually-hidden">Search tools</label>
+          <input
+            id="toolSearch"
+            type="search"
+            class="form-control form-control-lg search-input"
+            placeholder="Search tools... e.g. Calculators, Image, Converter"
+            autocomplete="off"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <h2 class="section-title" id="image-tools">Image Tools</h2>
+
+        <!-- 2 columns on mobile, 4 columns on desktop -->
+        <div id="toolGrid" class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Image Converter">
+            <a class="tool-card" href="Image converter/image-converter.html">
+              <h3 class="tool-card-title">Image Converter</h3>
+              <p class="tool-card-text">Convert images between different formats online.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Image Resizer">
+            <a class="tool-card" href="Image resizer/image-resizer.html">
+              <h3 class="tool-card-title">Image Resizer</h3>
+              <p class="tool-card-text">Resize images by pixels or percentage quickly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Image Compressor">
+            <a class="tool-card" href="image compressor/image-compressor.html">
+              <h3 class="tool-card-title">Image Compressor</h3>
+              <p class="tool-card-text">Compress images to reduce file size while preserving quality.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Image Cropper">
+            <a class="tool-card" href="Image Cropper/image-cropper.html">
+              <h3 class="tool-card-title">Image Cropper</h3>
+              <p class="tool-card-text">Crop images to custom sizes and aspect ratios.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Image to Text">
+            <a class="tool-card" href="image to text/Image to Text Tool (Alternative Copy).html">
+              <h3 class="tool-card-title">Image to Text</h3>
+              <p class="tool-card-text">Extract text from images using OCR technology.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Image Rotator or Flipper">
+            <a class="tool-card" href="image rotator/Image Rotator Tool.html">
+              <h3 class="tool-card-title">Image Rotator/Flipper</h3>
+              <p class="tool-card-text">Rotate and flip images in all directions.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Image to PDF Converter">
+            <a class="tool-card" href="image to pdf converter/image-to-pdf-converter.html">
+              <h3 class="tool-card-title">Image to PDF Converter</h3>
+              <p class="tool-card-text">Convert your images into professional PDF documents.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="PDF to Image Converter">
+            <a class="tool-card" href="PDF to Image Converter/pdf-to-image-converter.html">
+              <h3 class="tool-card-title">PDF to Image Converter</h3>
+              <p class="tool-card-text">Convert PDF pages into high-quality PNG images.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Background Remover">
+            <a class="tool-card" href="background remover/background-remover.html">
+              <h3 class="tool-card-title">Background Remover</h3>
+              <p class="tool-card-text">Remove image backgrounds instantly using AI technology.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="seo-tools">SEO Tools</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Meta Tag Generator">
+            <a class="tool-card" href="Meta Tag Generator/meta-tag-generator.html">
+              <h3 class="tool-card-title">Meta Tag Generator</h3>
+              <p class="tool-card-text">Create SEO-friendly meta title, description, and tags.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Keyword Density Checker">
+            <a class="tool-card" href="Keyword Density checker/keyword-density-checker.html">
+              <h3 class="tool-card-title">Keyword Density Checker</h3>
+              <p class="tool-card-text">Analyze keyword frequency and density in your content.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Sitemap Generator">
+            <a class="tool-card" href="Sitemap Generator/sitemap-generator.html">
+              <h3 class="tool-card-title">Sitemap Generator</h3>
+              <p class="tool-card-text">Generate XML sitemaps to improve search indexing.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Robots.txt Generator">
+            <a class="tool-card" href="Robot.txt generator/robot-txt-generator.html">
+              <h3 class="tool-card-title">Robots.txt Generator</h3>
+              <p class="tool-card-text">Create robots.txt rules for search engine crawlers.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="text-tools">Text Tools</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Word Counter">
+            <a class="tool-card" href="word and character counter/word and character counter.html">
+              <h3 class="tool-card-title">Word/Character Counter</h3>
+              <p class="tool-card-text">Count words and characters instantly for articles, posts, and essays.</p>
+            </a>
+          </div>
+         
+          <div class="col tool-item" data-title="Case Converter">
+            <a class="tool-card" href="Case Converter/case-converter.html">
+              <h3 class="tool-card-title">Case Converter</h3>
+              <p class="tool-card-text">Convert text to upper, lower, title, or sentence case.</p>
+            </a>
+          </div>
+         
+          <div class="col tool-item" data-title="URL Encoder and Decoder">
+            <a class="tool-card" href="URL Encoder & Decoder/public/url-tool.html">
+              <h3 class="tool-card-title">URL Encoder &amp; Decoder</h3>
+              <p class="tool-card-text">Encode or decode URL strings safely and quickly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Fancy Text Generator">
+            <a class="tool-card" href="Fancy Text Generator/fancy-text-generator.html">
+              <h3 class="tool-card-title">Fancy Text Generator</h3>
+              <p class="tool-card-text">Generate stylish Unicode text for social profiles.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Random Text Generator">
+            <a class="tool-card" href="random text generator/random-text-generator.html">
+              <h3 class="tool-card-title">Random Text Generator</h3>
+              <p class="tool-card-text">Generate random sample text for testing layouts.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="developer-tools">Developer Tools</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Code Editor">
+            <a class="tool-card" href="code editor/code-editor.html">
+              <h3 class="tool-card-title">Code Editor</h3>
+              <p class="tool-card-text">Write, edit, and run HTML, CSS, and JS code in real-time.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="JSON Formatter">
+            <a class="tool-card" href="JSON Formatter/json-formatter.html">
+              <h3 class="tool-card-title">JSON Formatter</h3>
+              <p class="tool-card-text">Beautify, validate, and format JSON data instantly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="HTML to Markdown Converter">
+            <a class="tool-card" href="HTML to Markdown Converter/html-to-markdown.html">
+              <h3 class="tool-card-title">HTML to Markdown Converter</h3>
+              <p class="tool-card-text">Convert HTML code into clean Markdown syntax.</p>
+            </a>
+          </div>
+  
+          <div class="col tool-item" data-title="CSS Minifier">
+            <a class="tool-card" href="css minifier/public/css-minifier.html">
+              <h3 class="tool-card-title">CSS Minifier</h3>
+              <p class="tool-card-text">Minify CSS files by removing spaces and comments.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="JavaScript Minifier">
+            <a class="tool-card" href="JavaScript Minifier/js-minifier.html">
+              <h3 class="tool-card-title">JavaScript Minifier</h3>
+              <p class="tool-card-text">Compress JavaScript code for faster loading times.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="SQL Formatter">
+            <a class="tool-card" href="SQL Formatter/sql-formatter.html">
+              <h3 class="tool-card-title">SQL Formatter</h3>
+              <p class="tool-card-text">Format SQL queries for better readability.</p>
+            </a>
+          </div>
+         
+          <div class="col tool-item" data-title="Markdown to HTML Converter">
+            <a class="tool-card" href="Markdown to HTML Converter/markdown-to-html.html">
+              <h3 class="tool-card-title">Markdown to HTML Converter</h3>
+              <p class="tool-card-text">Convert Markdown content to valid HTML code.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="math-and-calculators">Math &amp; Calculators</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Percentage Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/percentage-calculator.html">
+              <h3 class="tool-card-title">Percentage Calculator</h3>
+              <p class="tool-card-text">Calculate percentages, increases, decreases, and ratios.</p>
+            </a>
+          </div>
+         
+          <div class="col tool-item" data-title="Loan EMI Calculator">
+            <a class="tool-card" href="Loan EMI Calculator/loan-emi-calculator.html">
+              <h3 class="tool-card-title">Loan EMI Calculator</h3>
+              <p class="tool-card-text">Estimate monthly EMI payments for your loan.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Scientific Calculator">
+            <a class="tool-card" href="Scientific Calculator/scientific-calculator.html">
+              <h3 class="tool-card-title">Scientific Calculator</h3>
+              <p class="tool-card-text">Solve advanced math operations and expressions.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Discount Calculator">
+            <a class="tool-card" href="Discount Calculator/discount-calculator.html">
+              <h3 class="tool-card-title">Discount Calculator</h3>
+              <p class="tool-card-text">Calculate discounts, savings, and final prices.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Currency Converter">
+            <a class="tool-card" href="Currency Converter/currency-converter.html">
+              <h3 class="tool-card-title">Currency Converter</h3>
+              <p class="tool-card-text">Convert values between major world currencies.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Binary to Decimal Converter">
+            <a class="tool-card" href="Binary to decimal and decimal to binary/binary-decimal-converter.html">
+              <h3 class="tool-card-title">Binary-Decimal Converter</h3>
+              <p class="tool-card-text">Convert between binary and decimal numbers.</p>
+            </a>
+          </div>
+
+          <div class="col tool-item" data-title="Tip Calculator">
+            <a class="tool-card" href="Tip Calculator/tip-calculator.html">
+              <h3 class="tool-card-title">Tip Calculator</h3>
+              <p class="tool-card-text">Split bills and calculate tips instantly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="GST Calculator">
+            <a class="tool-card" href="Calculators/gst-calculator.html">
+              <h3 class="tool-card-title">GST Calculator</h3>
+              <p class="tool-card-text">Add or remove GST from product prices.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Profit or Loss Calculator">
+            <a class="tool-card" href="Calculators/profit-loss-calculator.html">
+              <h3 class="tool-card-title">Profit/Loss Calculator</h3>
+              <p class="tool-card-text">Calculate business profit, loss, and margin values.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Date Calculator">
+            <a class="tool-card" href="Calculators/date-calculator.html">
+              <h3 class="tool-card-title">Date Calculator</h3>
+              <p class="tool-card-text">Find days between dates or add/subtract days.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Hour Calculator">
+            <a class="tool-card" href="Calculators/hour-calculator.html">
+              <h3 class="tool-card-title">Hour Calculator</h3>
+              <p class="tool-card-text">Calculate hour differences and total time durations.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="unit-converters">Unit Converters</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Length Converter">
+            <a class="tool-card" href="Unit Conversion Tools/length-converter.html">
+              <h3 class="tool-card-title">Length Converter</h3>
+              <p class="tool-card-text">Convert distances and lengths across multiple units.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Weight Converter">
+            <a class="tool-card" href="Unit Conversion Tools/weight-converter.html">
+              <h3 class="tool-card-title">Weight Converter</h3>
+              <p class="tool-card-text">Convert kilograms, pounds, grams, and more.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Speed Converter">
+            <a class="tool-card" href="Unit Conversion Tools/speed-converter.html">
+              <h3 class="tool-card-title">Speed Converter</h3>
+              <p class="tool-card-text">Convert speed values between km/h, mph, and knots.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Temperature Converter">
+            <a class="tool-card" href="Unit Conversion Tools/temperature-converter.html">
+              <h3 class="tool-card-title">Temperature Converter</h3>
+              <p class="tool-card-text">Convert Celsius, Fahrenheit, and Kelvin easily.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Volume Converter">
+            <a class="tool-card" href="Unit Conversion Tools/volume-converter.html">
+              <h3 class="tool-card-title">Volume Converter</h3>
+              <p class="tool-card-text">Convert liters, milliliters, gallons, and cups.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Data Storage Converter">
+            <a class="tool-card" href="Unit Conversion Tools/data-storage-converter.html">
+              <h3 class="tool-card-title">Data Storage Converter</h3>
+              <p class="tool-card-text">Convert bytes, KB, MB, GB, TB, and more.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Energy Converter">
+            <a class="tool-card" href="Unit Conversion Tools/energy-converter.html">
+              <h3 class="tool-card-title">Energy Converter</h3>
+              <p class="tool-card-text">Convert joules, calories, kWh, and other units.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Pressure Converter">
+            <a class="tool-card" href="Unit Conversion Tools/pressure-converter.html">
+              <h3 class="tool-card-title">Pressure Converter</h3>
+              <p class="tool-card-text">Convert pressure units like bar, psi, and pascal.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Fuel Efficiency Converter">
+            <a class="tool-card" href="Unit Conversion Tools/fuel-efficiency-converter.html">
+              <h3 class="tool-card-title">Fuel Efficiency Converter</h3>
+              <p class="tool-card-text">Convert fuel economy values across distance units.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Angle Converter">
+            <a class="tool-card" href="Unit Conversion Tools/angle-converter.html">
+              <h3 class="tool-card-title">Angle Converter</h3>
+              <p class="tool-card-text">Convert angles between degrees, radians, and grads.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="security-and-encryption-tools">Security &amp; Encryption Tools</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="MD5 Hash Generator">
+            <a class="tool-card" href="security/md5-generator.html">
+              <h3 class="tool-card-title">MD5 Hash Generator</h3>
+              <p class="tool-card-text">Generate MD5 hash values for input text.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="SHA256 Hash Generator">
+            <a class="tool-card" href="security/sha256-generator.html">
+              <h3 class="tool-card-title">SHA256 Hash Generator</h3>
+              <p class="tool-card-text">Generate secure SHA256 hash strings instantly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Password Generator">
+            <a class="tool-card" href="security/password-generator.html">
+              <h3 class="tool-card-title">Password Generator</h3>
+              <p class="tool-card-text">Create strong random passwords for better security.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Random String Generator">
+            <a class="tool-card" href="security/random-string-generator.html">
+              <h3 class="tool-card-title">Random String Generator</h3>
+              <p class="tool-card-text">Generate random strings for tokens and testing.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Privacy Policy Generator">
+            <a class="tool-card" href="Privacy Policy Generator/privacy-policy-generator.html">
+              <h3 class="tool-card-title">Privacy Policy Generator</h3>
+              <p class="tool-card-text">Create a basic privacy policy for your website.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Random IP Generator">
+            <a class="tool-card" href="random ip generator/random-ip-generator.html">
+              <h3 class="tool-card-title">Random IP Generator</h3>
+              <p class="tool-card-text">Generate random IPv4 and IPv6 addresses for testing.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Base64 Encoder and Decoder">
+            <a class="tool-card" href="Base64 Encoder & Decoder/base64-encoder-decoder.html">
+              <h3 class="tool-card-title">Base64 Encoder &amp; Decoder</h3>
+              <p class="tool-card-text">Encode and decode Base64 strings quickly.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="social-media-tools">Social Media Tools</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Title Generator">
+            <a class="tool-card" href="Social Media Tools/title-generator.html">
+              <h3 class="tool-card-title">Title Generator</h3>
+              <p class="tool-card-text">Generate catchy titles for posts and content.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Description Generator">
+            <a class="tool-card" href="Social Media Tools/description-generator.html">
+              <h3 class="tool-card-title">Description Generator</h3>
+              <p class="tool-card-text">Create engaging descriptions for social platforms.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Hashtag Generator">
+            <a class="tool-card" href="Social Media Tools/hashtag-generator.html">
+              <h3 class="tool-card-title">Hashtag Generator</h3>
+              <p class="tool-card-text">Find trending and relevant hashtags quickly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Social Media Post Generator">
+            <a class="tool-card" href="Social Media Tools/social_media_post_generator.html">
+              <h3 class="tool-card-title">Social Media Post Generator</h3>
+              <p class="tool-card-text">Generate ready-to-publish social media post text.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Emoji Keyboard">
+            <a class="tool-card" href="Social Media Tools/emoji-keyboard.html">
+              <h3 class="tool-card-title">Emoji Keyboard</h3>
+              <p class="tool-card-text">Browse and copy emojis for your posts and chats.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="miscellaneous-tools">Miscellaneous Tools</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Barcode Generator">
+            <a class="tool-card" href="Miscellaneous Tools 1/barcode generator/barcode-generator.html">
+              <h3 class="tool-card-title">Barcode Generator</h3>
+              <p class="tool-card-text">Generate barcodes for products and labels.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Barcode Generator Alternative">
+            <a class="tool-card" href="barcode generator/public/barcode-tool.html">
+              <h3 class="tool-card-title">Barcode Generator (Alternative)</h3>
+              <p class="tool-card-text">Generate barcodes for products and labels.</p>
+            </a>
+          </div>
+    
+          <div class="col tool-item" data-title="QR Code Generator">
+            <a class="tool-card" href="qr code gen/public/qr-tool.html">
+              <h3 class="tool-card-title">QR Code Generator</h3>
+              <p class="tool-card-text">Generate QR codes for links, text, and contacts.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Base64 to Image Converter">
+            <a class="tool-card" href="Base64 to Image Converter/public/base64-converter.html">
+              <h3 class="tool-card-title">Base64 to Image Converter</h3>
+              <p class="tool-card-text">Convert Base64 code into downloadable image files.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Image to Base64 Converter">
+            <a class="tool-card" href="image to base64/public/Image to Base64 Converter.html">
+              <h3 class="tool-card-title">Image to Base64 Converter</h3>
+              <p class="tool-card-text">Convert image files into Base64 encoded text.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Barcode Reader">
+            <a class="tool-card" href="Miscellaneous Tools 1/barcode reader/barcode-reader.html">
+              <h3 class="tool-card-title">Barcode Reader</h3>
+              <p class="tool-card-text">Scan and decode barcodes using your camera.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Meme Generator">
+            <a class="tool-card" href="Meme Generator/meme-generator.html">
+              <h3 class="tool-card-title">Meme Generator</h3>
+              <p class="tool-card-text">Create custom memes with text and templates.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Resume Builder">
+            <a class="tool-card" href="resume builder/resume-builder.html">
+              <h3 class="tool-card-title">Resume Builder</h3>
+              <p class="tool-card-text">Build professional resumes in minutes.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Invoice Generator">
+            <a class="tool-card" href="Miscellaneous Tools 1/Invoice Generator/invoice-generator.html">
+              <h3 class="tool-card-title">Invoice Generator</h3>
+              <p class="tool-card-text">Create and export invoices for clients.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Invoice Generator 2">
+            <a class="tool-card" href="invoice generator 2/Invoice-Generator.html">
+              <h3 class="tool-card-title">Invoice Generator 2</h3>
+              <p class="tool-card-text">Create professional invoices with editable items and PDF download.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Business Name Generator">
+            <a class="tool-card" href="Miscellaneous Tools/business-name-generator.html">
+              <h3 class="tool-card-title">Business Name Generator</h3>
+              <p class="tool-card-text">Generate creative names for your business.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Lottery Number Generator">
+            <a class="tool-card" href="Miscellaneous Tools/lottery-number-generator.html">
+              <h3 class="tool-card-title">Lottery Number Generator</h3>
+              <p class="tool-card-text">Generate random lottery number combinations.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Flip a Coin Simulator">
+            <a class="tool-card" href="Miscellaneous Tools/coin-flip-simulator.html">
+              <h3 class="tool-card-title">Flip a Coin Simulator</h3>
+              <p class="tool-card-text">Simulate a fair coin toss instantly online.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Random or Fake Phone Number Generator">
+            <a class="tool-card" href="Miscellaneous Tools/phone-number-generator.html">
+              <h3 class="tool-card-title">Random/Fake Phone Number Generator</h3>
+              <p class="tool-card-text">Generate random sample phone numbers for testing.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Dice Roller Simulator">
+            <a class="tool-card" href="Miscellaneous Tools/Dice Roller Simulator.html">
+              <h3 class="tool-card-title">Dice Roller Simulator</h3>
+              <p class="tool-card-text">Roll one or more virtual dice instantly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Daily Planner Creator">
+            <a class="tool-card" href="Miscellaneous Tools/Daily Planner Creator.html">
+              <h3 class="tool-card-title">Daily Planner Creator</h3>
+              <p class="tool-card-text">Create and organize your daily schedule.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="ASCII Tool">
+            <a class="tool-card" href="Miscellaneous Tools/ascii-tool.html">
+              <h3 class="tool-card-title">ASCII Tool</h3>
+              <p class="tool-card-text">Convert Characters to ASCII and ASCII to Characters.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Urdu Keyboard">
+            <a class="tool-card" href="Miscellaneous Tools/urdu-keyboard.html">
+              <h3 class="tool-card-title">Urdu Keyboard</h3>
+              <p class="tool-card-text">Type Urdu online with our virtual Urdu keyboard.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Wedding Invitation Generator">
+            <a class="tool-card" href="Miscellaneous Tools 1/wedding invitation generator/wedding-invitation-generator.html">
+              <h3 class="tool-card-title">Wedding Invitation Generator</h3>
+              <p class="tool-card-text">Design simple wedding invitation cards quickly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Story Plot Generator">
+            <a class="tool-card" href="Miscellaneous Tools 1/story plot generator/story-plot-generator.html">
+              <h3 class="tool-card-title">Story Plot Generator</h3>
+              <p class="tool-card-text">Generate creative story plot ideas and prompts.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Spreadsheet Converter">
+            <a class="tool-card" href="Spreadsheet converter/spreadsheet-converter.html">
+              <h3 class="tool-card-title">Spreadsheet Converter</h3>
+              <p class="tool-card-text">Convert spreadsheets between different formats easily.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Fake Address Generator">
+            <a class="tool-card" href="Fake Address Generator/fake-address-generator.html">
+              <h3 class="tool-card-title">Fake Address Generator</h3>
+              <p class="tool-card-text">Generate random address data for testing use.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Calculator for Electric Bills">
+            <a class="tool-card" href="Calculators/electric-bill-calculator.html">
+              <h3 class="tool-card-title">Calculator for Electric Bills</h3>
+              <p class="tool-card-text">Estimate electricity bills from unit consumption.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Leap Year Checker">
+            <a class="tool-card" href="leap year checker/leap-year-checker.html">
+              <h3 class="tool-card-title">Leap Year Checker</h3>
+              <p class="tool-card-text">Check whether a year is leap year or not.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Name to Numerology Calculator">
+            <a class="tool-card" href="Calculators/name-num.html">
+              <h3 class="tool-card-title">Name to Numerology Calculator</h3>
+              <p class="tool-card-text">Calculate numerology value based on name letters.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="color-tools">Color Tools</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Color Picker from Image">
+            <a class="tool-card" href="color tools/color-picker.html">
+              <h3 class="tool-card-title">Color Picker from Image</h3>
+              <p class="tool-card-text">Pick exact color values directly from uploaded images.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="HEX to RGB Converter">
+            <a class="tool-card" href="color tools/color-converter.html">
+              <h3 class="tool-card-title">HEX to RGB Converter</h3>
+              <p class="tool-card-text">Convert color codes between HEX and RGB formats.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Gradient Generator">
+            <a class="tool-card" href="color tools/gradient-generator.html">
+              <h3 class="tool-card-title">Gradient Generator</h3>
+              <p class="tool-card-text">Create smooth CSS gradients with custom directions.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Color Palette Generator">
+            <a class="tool-card" href="color tools/palette-generator.html">
+              <h3 class="tool-card-title">Color Palette Generator</h3>
+              <p class="tool-card-text">Generate matching color palettes for design projects.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Contrast Checker">
+            <a class="tool-card" href="color tools/contrast-checker.html">
+              <h3 class="tool-card-title">Contrast Checker</h3>
+              <p class="tool-card-text">Check text and background contrast accessibility levels.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Color Blindness Simulator">
+            <a class="tool-card" href="color tools/color-blindness.html">
+              <h3 class="tool-card-title">Color Blindness Simulator</h3>
+              <p class="tool-card-text">Preview visuals under different color vision conditions.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="financial-calculators">Financial Calculators</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Mortgage Calculator">
+            <a class="tool-card" href="Financial Calculators/public/mortgage-calculator.html">
+              <h3 class="tool-card-title">Mortgage Calculator</h3>
+              <p class="tool-card-text">Estimate mortgage payments and total loan cost.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Loan Calculator">
+            <a class="tool-card" href="Financial Calculators/public/loan-calculator.html">
+              <h3 class="tool-card-title">Loan Calculator</h3>
+              <p class="tool-card-text">Calculate monthly loan installments and totals.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Auto Loan Calculator">
+            <a class="tool-card" href="Financial Calculators/public/auto-loan-calculator.html">
+              <h3 class="tool-card-title">Auto Loan Calculator</h3>
+              <p class="tool-card-text">Calculate car loan EMI and repayment schedule.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Interest Calculator">
+            <a class="tool-card" href="Financial Calculators/public/interest-calculator.html">
+              <h3 class="tool-card-title">Interest Calculator</h3>
+              <p class="tool-card-text">Compute interest amount over time quickly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Payment Calculator">
+            <a class="tool-card" href="Financial Calculators/public/payment-calculator.html">
+              <h3 class="tool-card-title">Payment Calculator</h3>
+              <p class="tool-card-text">Estimate periodic payments for loans and plans.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Retirement Calculator">
+            <a class="tool-card" href="Financial Calculators/public/retirement-calculator.html">
+              <h3 class="tool-card-title">Retirement Calculator</h3>
+              <p class="tool-card-text">Project retirement savings and future income goals.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Amortization Calculator">
+            <a class="tool-card" href="Financial Calculators/public/amortization-calculator.html">
+              <h3 class="tool-card-title">Amortization Calculator</h3>
+              <p class="tool-card-text">View principal and interest breakup per installment.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Investment Calculator">
+            <a class="tool-card" href="Financial Calculators/public/investment-calculator.html">
+              <h3 class="tool-card-title">Investment Calculator</h3>
+              <p class="tool-card-text">Estimate growth of your investments over time.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Inflation Calculator">
+            <a class="tool-card" href="Financial Calculators/public/inflation-calculator.html">
+              <h3 class="tool-card-title">Inflation Calculator</h3>
+              <p class="tool-card-text">Measure purchasing power changes across years.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Finance Calculator">
+            <a class="tool-card" href="Financial Calculators/public/finance-calculator.html">
+              <h3 class="tool-card-title">Finance Calculator</h3>
+              <p class="tool-card-text">Perform common finance calculations in one place.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Income Tax Calculator">
+            <a class="tool-card" href="Financial Calculators/public/income-tax-calculator.html">
+              <h3 class="tool-card-title">Income Tax Calculator</h3>
+              <p class="tool-card-text">Estimate annual income tax based on salary inputs.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Compound Interest Calculator">
+            <a class="tool-card" href="Financial Calculators/public/compound-interest-calculator.html">
+              <h3 class="tool-card-title">Compound Interest Calculator</h3>
+              <p class="tool-card-text">Calculate returns with compound growth over time.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Salary Calculator">
+            <a class="tool-card" href="Financial Calculators/public/salary-calculator.html">
+              <h3 class="tool-card-title">Salary Calculator</h3>
+              <p class="tool-card-text">Break down gross and net salary estimates.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Interest Rate Calculator">
+            <a class="tool-card" href="Financial Calculators/public/interest-rate-calculator.html">
+              <h3 class="tool-card-title">Interest Rate Calculator</h3>
+              <p class="tool-card-text">Determine applicable interest rates from loan inputs.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Sales Tax Calculator">
+            <a class="tool-card" href="Financial Calculators/public/sales-tax-calculator.html">
+              <h3 class="tool-card-title">Sales Tax Calculator</h3>
+              <p class="tool-card-text">Calculate final amounts including or excluding sales tax.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="fitness-and-health-calculators">Fitness &amp; Health Calculators</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="BMI Calculator">
+            <a class="tool-card" href="BMI Calculator/bmi-calculator.html">
+              <h3 class="tool-card-title">BMI Calculator</h3>
+              <p class="tool-card-text">Check body mass index using height and weight.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Calorie Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/calorie-calculator.html">
+              <h3 class="tool-card-title">Calorie Calculator</h3>
+              <p class="tool-card-text">Estimate daily calorie needs based on your goals.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Body Fat Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/body-fat-calculator.html">
+              <h3 class="tool-card-title">Body Fat Calculator</h3>
+              <p class="tool-card-text">Estimate body fat percentage from basic measurements.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="BMR Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/bmr-calculator.html">
+              <h3 class="tool-card-title">BMR Calculator</h3>
+              <p class="tool-card-text">Calculate basal metabolic rate and energy burn.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Ideal Weight Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/ideal-weight-calculator.html">
+              <h3 class="tool-card-title">Ideal Weight Calculator</h3>
+              <p class="tool-card-text">Find a healthy target weight range quickly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Pace Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/pace-calculator.html">
+              <h3 class="tool-card-title">Pace Calculator</h3>
+              <p class="tool-card-text">Calculate running pace, distance, and finish time.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Pregnancy Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/pregnancy-calculator.html">
+              <h3 class="tool-card-title">Pregnancy Calculator</h3>
+              <p class="tool-card-text">Track pregnancy week-by-week timeline estimates.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Pregnancy Conception Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/pregnancy-conception-calculator.html">
+              <h3 class="tool-card-title">Pregnancy Conception Calculator</h3>
+              <p class="tool-card-text">Estimate probable conception date based on cycle data.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Due Date Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/due-date-calculator.html">
+              <h3 class="tool-card-title">Due Date Calculator</h3>
+              <p class="tool-card-text">Estimate expected delivery date quickly and easily.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="math-calculators">Math Calculators</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Scientific Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/scientific-calculator.html">
+              <h3 class="tool-card-title">Scientific Calculator</h3>
+              <p class="tool-card-text">Solve advanced equations and scientific functions.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Fraction Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/fraction-calculator.html">
+              <h3 class="tool-card-title">Fraction Calculator</h3>
+              <p class="tool-card-text">Add, subtract, multiply, and divide fractions.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Percentage Calculator">
+            <a class="tool-card" href="percentage calculator/percentage-calculator.html">
+              <h3 class="tool-card-title">Percentage Calculator</h3>
+              <p class="tool-card-text">Calculate percentages, change, and ratios quickly.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Random Number Generator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/random-number-generator.html">
+              <h3 class="tool-card-title">Random Number Generator</h3>
+              <p class="tool-card-text">Generate random numbers in custom ranges.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Triangle Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/triangle-calculator.html">
+              <h3 class="tool-card-title">Triangle Calculator</h3>
+              <p class="tool-card-text">Calculate triangle sides, angles, and area values.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Standard Deviation Calculator">
+            <a class="tool-card" href="math and fitness cal/public/calculators/standard-deviation-calculator.html">
+              <h3 class="tool-card-title">Standard Deviation Calculator</h3>
+              <p class="tool-card-text">Compute data spread and standard deviation instantly.</p>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="section-title mt-4" id="other-calculators">Other Calculators</h2>
+        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+          <div class="col tool-item" data-title="Age Calculator">
+            <a class="tool-card" href="Age Calculator/age-calculator.html">
+              <h3 class="tool-card-title">Age Calculator</h3>
+              <p class="tool-card-text">Calculate exact age from date of birth.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Date Calculator">
+            <a class="tool-card" href="other calculators/public/date-calculator.html">
+              <h3 class="tool-card-title">Date Calculator (2)</h3>
+              <p class="tool-card-text">Calculate date differences and future/past dates.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Time Calculator">
+            <a class="tool-card" href="other calculators/public/time-calculator.html">
+              <h3 class="tool-card-title">Time Calculator</h3>
+              <p class="tool-card-text">Add, subtract, and convert time values easily.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Hours Calculator">
+            <a class="tool-card" href="other calculators/public/hours-calculator.html">
+              <h3 class="tool-card-title">Hours Calculator (2)</h3>
+              <p class="tool-card-text">Calculate worked hours and total durations.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="GPA Calculator">
+            <a class="tool-card" href="other calculators/public/gpa-calculator.html">
+              <h3 class="tool-card-title">GPA Calculator</h3>
+              <p class="tool-card-text">Compute GPA based on grades and credit hours.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Grade Calculator">
+            <a class="tool-card" href="other calculators/public/grade-calculator.html">
+              <h3 class="tool-card-title">Grade Calculator</h3>
+              <p class="tool-card-text">Estimate final grades using assignment scores.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Concrete Calculator">
+            <a class="tool-card" href="other calculators/public/concrete-calculator.html">
+              <h3 class="tool-card-title">Concrete Calculator</h3>
+              <p class="tool-card-text">Estimate concrete volume for construction projects.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Subnet Calculator">
+            <a class="tool-card" href="other calculators/public/subnet-calculator.html">
+              <h3 class="tool-card-title">Subnet Calculator</h3>
+              <p class="tool-card-text">Calculate network ranges, masks, and hosts.</p>
+            </a>
+          </div>
+          <div class="col tool-item" data-title="Conversion Calculator">
+            <a class="tool-card" href="other calculators/public/conversion-calculator.html">
+              <h3 class="tool-card-title">Conversion Calculator</h3>
+              <p class="tool-card-text">Convert between common measurement units quickly.</p>
+            </a>
+          </div>
+        </div>
+
+        <p id="noResults" class="no-results">No tools found. Try another keyword.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-6">
+          <div class="footer-logo">
+            <i class="bi bi-tools" aria-hidden="true"></i>
+            <span>ToolHub</span>
+          </div>
+          <p class="footer-text">
+            ToolHub is an all-in-one platform to quickly find and use image, text, developer,
+            calculator, and utility tools from one clean homepage.
+          </p>
+        </div>
+        <div class="col-lg-6">
+          <div class="footer-nav-title text-lg-end">Quick Links</div>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="index.html">Home</a></li>
+            <li><a class="footer-link" href="popular-tools.html">Popular</a></li>
+            <li><a class="footer-link" href="about-us.html">About</a></li>
+            <li><a class="footer-link" href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a class="footer-link" href="terms-conditions.html">Terms & Conditions</a></li>
+            <li><a class="footer-link" href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy text-center">
+        <small>&copy; 2026 ToolHub. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById("toolSearch");
+      var noResults = document.getElementById("noResults");
+      var categories = [];
+      var headings = document.querySelectorAll("main h2.section-title");
+      categories = Array.prototype.map.call(headings, function (heading) {
+        var row = heading.nextElementSibling;
+        var isValidRow = row && row.classList.contains("row") && row.querySelector(".tool-item");
+        var items = isValidRow ? row.querySelectorAll(".tool-item") : [];
+        return {
+          heading: heading,
+          row: isValidRow ? row : null,
+          items: items
+        };
+      }).filter(function (category) {
+        return category.row && category.items.length > 0;
+      });
+
+      function getRelevanceScore(title, query) {
+        if (!query) return 0;
+        if (title === query) return 100;
+        if (title.indexOf(query) === 0) return 80;
+        if (title.indexOf(query) !== -1) return 60;
+
+        var words = query.split(/\s+/).filter(Boolean);
+        if (words.length) {
+          var containsAllWords = words.every(function (word) {
+            return title.indexOf(word) !== -1;
+          });
+          if (containsAllWords) return 50;
+
+          var prefixWordMatch = words.some(function (word) {
+            return title.split(" ").some(function (part) {
+              return part.indexOf(word) === 0;
+            });
+          });
+          if (prefixWordMatch) return 40;
+        }
+
+        return 0;
+      }
+
+      function filterTools() {
+        var query = searchInput.value.trim().toLowerCase();
+        var visibleCount = 0;
+
+        if (!query) {
+          categories.forEach(function (category) {
+            category.heading.style.display = "";
+            if (category.row) category.row.style.display = "";
+            Array.prototype.forEach.call(category.items, function (item) {
+              item.style.display = "";
+              visibleCount += 1;
+            });
+          });
+          noResults.style.display = "none";
+          return;
+        }
+
+        categories.forEach(function (category) {
+          var primaryMatches = [];
+          var highlyRelevant = [];
+
+          Array.prototype.forEach.call(category.items, function (item) {
+            var title = (item.getAttribute("data-title") || "").toLowerCase();
+            var score = getRelevanceScore(title, query);
+
+            if (score >= 60) {
+              primaryMatches.push(item);
+            } else if (score >= 40) {
+              highlyRelevant.push(item);
+            }
+          });
+
+          var extras = primaryMatches.length ? highlyRelevant.slice(0, 2) : [];
+          var itemsToShow = primaryMatches.concat(extras);
+          var hasVisibleItems = itemsToShow.length > 0;
+
+          category.heading.style.display = hasVisibleItems ? "" : "none";
+          if (category.row) category.row.style.display = hasVisibleItems ? "" : "none";
+
+          Array.prototype.forEach.call(category.items, function (item) {
+            var showItem = itemsToShow.indexOf(item) !== -1;
+            item.style.display = showItem ? "" : "none";
+            if (showItem) visibleCount += 1;
+          });
+        });
+
+        noResults.style.display = visibleCount === 0 ? "block" : "none";
+      }
+
+      searchInput.addEventListener("input", filterTools);
+    })();
+  </script>
+</body>
+</html>
